@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "934c1767-cef2-49cc-aab6-14728b7e3ad4",
+  "repository": "kimkimrh2000-bit/ryunho-tig-20261224-0256-934c17",
+  "sourceCommit": "8a9e7773bf008662a9794302349638ec4a0f293e",
+  "request": {
+    "title": "Create a Brief PPT on Reward Hacking in VLMs",
+    "requestCategory": "docs",
+    "scope": "Prepare a brief PowerPoint presentation for professors that surveys the paper on reward hacking in VLMs and explains its motivation and proposed method. Assumption: the requester means a particular paper titled or about “Reward Hacking in VLMs”; no paper or source is present in the project, so the paper to survey needs confirmation.",
+    "acceptanceChecks": [
+      "A brief PowerPoint file is provided for a professor audience.",
+      "The slides briefly explain the paper’s motivation and proposed method.",
+      "The presentation accurately reflects the paper; the source paper is identified or provided."
+    ],
+    "aiRequirement": {
+      "provider": "codex",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "source": "declared"
+    },
+    "rewardTig": "0",
+    "rewardMultiplier": "1.5",
+    "executionDeadlineAt": "2026-12-25T02:56:04.224Z",
+    "originalRequest": "Prepare a brief PowerPoint presentation for professors that surveys the paper on reward hacking in VLMs and explains its motivation and proposed method. Assumption: the requester means a particular paper titled or about “Reward Hacking in VLMs”; no paper or source is present in the project, so the paper to survey needs confirmation.",
+    "context": "Project folder: ryunho. Git: branch main at 8a9e777; 0 changed and 0 new file(s) not yet committed. Tracked files: none.",
+    "completedWork": "Recent commits: \"Initialize project for Tokenisgold\".",
+    "constraints": [],
+    "setupSteps": [
+      "No install command was found in the project; follow its README. The project has no tracked files, so setup instructions need confirmation."
+    ],
+    "testSteps": [
+      "No test command was found in the project. Review the PowerPoint against the acceptance checks once the source paper is confirmed."
+    ]
+  },
+  "layout": "tree"
+}
